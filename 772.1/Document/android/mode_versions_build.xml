@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<root>
+	<mode name="ArenaMode" modeid="380" realversion="191.1" prev_version="189.1"/>
+	<mode name="ChessPlayerRes" modeid="0" realversion="269.1" prev_version="267.1"/>
+	<mode name="CloneImbaMode" modeid="360" realversion="209.1" prev_version="207.1"/>
+	<mode name="CloneImbaOneRoadMode" modeid="390" realversion="189.1" prev_version="187.1"/>
+	<mode name="CloneMode" modeid="220" realversion="193.1" prev_version="191.1"/>
+	<mode name="CommonRes" modeid="0" realversion="163.1" prev_version="161.1"/>
+	<mode name="CustomRoomMode" modeid="999" realversion="57.1" prev_version="55.1"/>
+	<mode name="DayBreakMode" modeid="400" realversion="173.1" prev_version="171.1"/>
+	<mode name="DeathRacingMode" modeid="230" realversion="193.1" prev_version="191.1"/>
+	<mode name="DefenceMode" modeid="320" realversion="197.1" prev_version="195.1"/>
+	<mode name="DisOrderMode" modeid="130" realversion="95.1" prev_version="93.1"/>
+	<mode name="EvolutionMode" modeid="270" realversion="191.1" prev_version="189.1"/>
+	<mode name="HotHeroMode" modeid="420" realversion="123.1" prev_version="121.1"/>
+	<mode name="ImbaMode" modeid="260" realversion="209.1" prev_version="207.1"/>
+	<mode name="Imbaskill1_Mode" modeid="1006" realversion="57.1" prev_version="55.1"/>
+	<mode name="MagicChess" modeid="340" realversion="277.1" prev_version="275.1"/>
+	<mode name="Mapmode1_Win1_Mode" modeid="1000" realversion="57.1" prev_version="55.1"/>
+	<mode name="Mapmode2_Win1_Mode" modeid="1001" realversion="57.1" prev_version="55.1"/>
+	<mode name="Mapmode3_Win1_Mode" modeid="1002" realversion="57.1" prev_version="55.1"/>
+	<mode name="Mapmode4_Win1_Mode" modeid="1003" realversion="57.1" prev_version="55.1"/>
+	<mode name="Mapmode5_Win1_Mode" modeid="1004" realversion="57.1" prev_version="55.1"/>
+	<mode name="Mapmode6_Win1_Mode" modeid="1005" realversion="57.1" prev_version="55.1"/>
+	<mode name="MonsterRes" modeid="0" realversion="189.1" prev_version="187.1"/>
+	<mode name="OverDriveHeroMode" modeid="440" realversion="63.1" prev_version="61.1"/>
+	<mode name="PartyMode" modeid="410" realversion="127.1" prev_version="125.1"/>
+	<mode name="ResHotFix" modeid="0" realversion="151.1" prev_version="149.1"/>
+	<mode name="RogueMobaMode" modeid="430" realversion="27.1" prev_version="25.1"/>
+	<mode name="ScrambleMode" modeid="280" realversion="201.1" prev_version="199.1"/>
+	<mode name="SurvivalMode" modeid="200" realversion="129.1" prev_version="127.1"/>
+	<mode name="ThemeParkMode" modeid="500" realversion="99.1" prev_version="97.1"/>
+	</root>
